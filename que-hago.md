@@ -1,17 +1,9 @@
 # Qué hago
 
-Soy emprendedor independiente, dueño de mis propios negocios:
+Trabajo en **Catalizadora**, la agencia de IA y crecimiento digital, con Pablo:
 
-1. **Envíos de remesas a Venezuela** — mi negocio principal. Clientes: personas que envían remesas a Venezuela.
-2. **Tienda online de carteras para damas** — venta de carteras con app propia en Play Store y App Store. Clientes: mujeres que compran carteras online.
+1. **Truly Inbound** — sitios, blog y analítica de las oficinas de Truly Nolen por país y ciudad (Centroamérica, Sudamérica, Brasil, Europa). Linear: equipo TN.
+2. **Clientes de Catalizadora** — MAGIA, Atlas (el SaaS marca blanca), bots y sitios de cada marca: Pigeon/Lumilú, Londri, Water Matters, Grupo García, Estrada, El Hilar, Viento, entre otros. Linear: equipo CAT.
+3. **Herramientas internas de Catalizadora** — Zenith, Radar, el hub compartido, infraestructura y recetas.
 
-Tareas que más tiempo me quitan cada semana:
-- Responder mensajes de clientes
-- Hacer seguimiento de envíos
-- Subir productos nuevos
-- Contestar pedidos
-
-Lo que quiero que mi IA opere por mí:
-- Atender clientes
-- Subir fotos de mercancía nueva
-- Generar envíos de courier
+Mis tareas llegan por Slack (canales y DM), WhatsApp y llamadas. Lo que hago cada día y lo que queda pendiente vive en Linear, proyecto «Trabajos de Roger».
